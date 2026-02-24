@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #000000, #001a26);
+    font-family: Arial, sans-serif;
+}
+
+/* Center wrapper */
+.projects-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main invitation card */
+.projects-card {
+    width: 1400px;
+    padding: 80px;
+    background: rgba(0,0,0,0.85);
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgb(54, 92, 92);
+    text-align: center;
+    color: white;
+}
+
+/* Title */
+.section-title {
+    font-size: 32px;
+    color: rgb(42, 167, 167);
+    text-shadow: 0 0 10px rgb(42, 167, 167);
+}
+
+/* Invitation text */
+.invite-text {
+    margin: 15px 0 30px;
+    color: #ccc;
+}
+
+/* Project grid */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Small project boxes */
+.project-box {
+    padding: 18px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 8px;
+    border: 1px solid rgba(0,255,255,0.3);
+    transition: 0.3s;
+}
+
+.project-box:hover {
+    box-shadow: 0 0 15px cyan;
+    transform: translateY(-5px);
+}
+
+.project-box h3 {
+    color: cyan;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.project-box p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+.parallax-section {
+    height: 100vh;
+    background-image: url("yourimage.png"); /* change your image name */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.parallax-content {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    transition: transform 0.2s ease-out;
+}

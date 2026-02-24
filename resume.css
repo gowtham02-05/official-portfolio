@@ -1,0 +1,150 @@
+.card {
+    width: 10000px;
+    padding: 400px;
+    background: rgba(0,0,0,0.8);
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    border-radius: 10px;
+    box-shadow: 0 0 25px cyan;
+}
+
+/* Left side */
+.left-section {
+    text-align: center;
+}
+
+.resume-icon {
+    font-size: 120px;
+    color: cyan;
+    text-shadow: 0 0 20px cyan;
+}
+
+/* Right side */
+.right-section {
+    max-width: 500px;
+}
+
+.right-section p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 20px;
+    margin-right: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* View Button */
+.view-btn {
+    background: cyan;
+    color: black;
+}
+
+.view-btn:hover {
+    box-shadow: 0 0 15px cyan;
+}
+
+/* Download Button */
+.download-btn {
+    border: 1px solid cyan;
+    color: cyan;
+}
+
+.download-btn:hover {
+    background: cyan;
+    color: black;
+}
+.card {
+    width: 700px;
+    padding: 50px;
+    background: rgba(0,0,0,0.8);
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    border-radius: 10px;
+    box-shadow: 0 0 25px cyan;
+}
+
+/* Left side */
+.left-section {
+    text-align: center;
+}
+
+.resume-icon {
+    font-size: 120px;
+    color: cyan;
+    text-shadow: 0 0 20px cyan;
+}
+
+/* Right side */
+.right-section {
+    max-width: 500px;
+}
+
+.right-section p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 20px;
+    margin-right: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* View Button */
+.view-btn {
+    background: cyan;
+    color: black;
+}
+
+.view-btn:hover {
+    box-shadow: 0 0 15px cyan;
+}
+
+/* Download Button */
+.download-btn {
+    border: 1px solid cyan;
+    color: cyan;
+}
+
+.download-btn:hover {
+    background: cyan;
+    color: black;
+}
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    align-items: center;       /* center vertically */
+    background: #0a0a0a;       /* optional dark background */
+}
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #000000, #001f2f, #000000);
+    background-size: 400% 400%;
+    animation: bgMove 12s ease infinite;
+    overflow: hidden;
+    
+}
+
+/* Smooth moving background */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}

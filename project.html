@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="project.css">
+      <div class="projects-wrapper">
+
+    <div class="projects-card">
+        <h2 class="section-title">My Projects</h2>
+        <p class="invite-text">
+            𝓗𝓮𝓻𝓮 𝓪𝓻𝓮 𝓼𝓸𝓶𝓮 𝓸𝓯 𝓶𝔂 𝓴𝓮𝔂 𝓹𝓻𝓸𝓳𝓮𝓬𝓽𝓼 𝓲𝓷 𝔀𝓮𝓫 𝓭𝓮𝓿𝓮𝓵𝓸𝓹𝓶𝓮𝓷𝓽, 𝓬𝔂𝓫𝓮𝓻𝓼𝓮𝓬𝓾𝓻𝓲𝓽𝔂, 𝓪𝓷𝓭 𝓹𝓻𝓸𝓰𝓻𝓪𝓶𝓶𝓲𝓷𝓰.
+        </p>
+
+        <div class="projects-container">
+
+            <div class="project-box">
+                <h3>PHOTOGRAM</h3>
+                <p>Photogram is a social media web application similar to Instagram that allows users to upload photos, share moments, and interact through likes and comments.</p>
+            </div>
+
+            <div class="project-box">
+                <h3>VISOKART</h3>
+                <p>Digital visiting card system designed for easy sharing by visually impaired people.</p>
+            </div>
+
+            <div class="project-box">
+                <h3>ONLINE AUCTION</h3>
+                <p>Web application that enables users to participate in real-time product bidding.</p>
+            </div>
+
+            <div class="project-box">
+                <h3>SMART MUSIC PLAYER</h3>
+                <p>Built to practice programming concepts and improve development skills.</p>
+            </div>
+
+            <div class="project-box">
+                <h3>QUANTUM HACK</h3>
+                <p>Cybersecurity learning project focused on ethical hacking and security testing.</p>
+            </div>
+
+            <div class="project-box">
+                <h3>ZERO TRACE</h3>
+                <p>Privacy-focused network tool for secure and low-visibility system scanning.</p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+</section>
+<section class="parallax-section">
+    <div class="parallax-content">
+        <h1>My Projects</h1>
+        <p>Here are some of my works</p>
+    </div>
+</section>
+const parallax = document.querySelector(".parallax");
+
+document.addEventListener("mousemove", function(e) {
+    let x = (window.innerWidth / 2 - e.clientX) / 20;
+    let y = (window.innerHeight / 2 - e.clientY) / 20;
+
+    parallax.style.backgroundPosition = `${50 + x}% ${50 + y}%`;
+});
+        </body>
+        
+    </head>
+</html>
