@@ -3,6 +3,7 @@
   <head><!DOCTYPE html>
 <html>
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <body>
     
@@ -327,6 +328,56 @@ function submitReport() {
         document.getElementById("reportText").value = "";
     }, 1500);
 }
+</script>
+<script>
+  // Fade in when page loads
+  window.addEventListener("load", () => {
+    document.body.classList.add("page-loaded");
+  });
+
+  // Smooth transition on link click
+  document.querySelectorAll("a").forEach(link => {
+    const isInternal = link.hostname === window.location.hostname;
+
+    if (isInternal && link.getAttribute("href") && !link.getAttribute("href").startsWith("#")) {
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+        const href = this.href;
+
+        document.body.classList.remove("page-loaded");
+        document.body.classList.add("page-exit");
+
+        setTimeout(() => {
+          window.location.href = href;
+        }, 500);
+      });
+    }
+  });
+</script>
+<script>
+  // Page fade-in on load
+  window.addEventListener("load", () => {
+    document.body.classList.add("page-loaded");
+  });
+
+  // Blur transition on internal links
+  document.querySelectorAll("a").forEach(link => {
+    const isInternal = link.hostname === window.location.hostname;
+
+    if (isInternal && link.getAttribute("href") && !link.getAttribute("href").startsWith("#")) {
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+        const href = this.href;
+
+        document.body.classList.remove("page-loaded");
+        document.body.classList.add("page-exit");
+
+        setTimeout(() => {
+          window.location.href = href;
+        }, 600);
+      });
+    }
+  });
 </script>
    </body>
     </head>
