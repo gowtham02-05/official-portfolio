@@ -379,6 +379,34 @@ function submitReport() {
     }
   });
 </script>
+<!-- AI Assistant Button -->
+<div class="ai-assistant" onclick="openAI()">
+    🤖
+</div>
+
+<!-- AI Chat Box -->
+<div id="aiBox" class="ai-box">
+    <div class="ai-header">
+        AI Assistant
+        <span onclick="closeAI()">✖</span>
+    </div>
+    <div class="ai-body">
+        <p>Hello 👋 I am Gowtham's AI Assistant.</p>
+        <p>How can I help you?</p>
+    </div>
+</div>
+<div class="ai-assistant" onclick="openAI()">
+    🤖
+</div>
    </body>
     </head>
+    <script>
+function openAI() {
+    document.getElementById("aiBox").style.display = "flex";
+}
+
+function closeAI() {
+    document.getElementById("aiBox").style.display = "none";
+}
+</script>
 </html>

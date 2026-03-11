@@ -464,3 +464,92 @@ body.page-exit {
   }
 
 }
+/* Floating AI Button */
+.ai-assistant {
+    position: fixed;              /* THIS makes it float */
+    bottom: 25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+    cursor: pointer;
+
+    border-radius: 50%;
+
+    /* Glass effect */
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+
+    z-index: 9999;
+
+    transition: all 0.3s ease;
+}
+
+.ai-assistant:hover {
+    transform: scale(1.1);
+}
+
+.ai-assistant:hover {
+    transform: scale(1.1);
+}
+
+/* Chat Box */
+.ai-box {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 300px;
+    background: #111;
+    color: white;
+    border-radius: 15px;
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 9999;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Header */
+.ai-header {
+    background: #0072ff;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+/* Body */
+.ai-body {
+    padding: 15px;
+    font-size: 14px;
+}
+.water-btn,
+.ai-assistant {
+    position: fixed;
+    bottom: 20px;      /* SAME VALUE */
+    width: 60px;       /* SAME SIZE */
+    height: 60px;      /* SAME SIZE */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 24px;
+    z-index: 9999;
+}
+.water-btn {
+    left: 20px;
+}
+
+.ai-assistant {
+    right: 20px;
+}
